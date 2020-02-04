@@ -1,1 +1,1 @@
-Welcome to the GruppeX wiki!
+Welcome to the **GruppeX**!
