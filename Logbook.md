@@ -24,7 +24,9 @@ Practical
 Discussing the case
 Planning contact 
 - social media
-- Times
+- Times we are available
+1. and 2. iteration 
+- what do we have to turn in
 Choosing which counselor we want
 ### Chores for next
 ### Next meeting
