@@ -20,6 +20,8 @@
 ### Tesniem El-Merie
 * **E-mail:** tes_7583@hotmail.com
 * **Telefon:** 42 20 49 97
+* **Google mail:** tesn0002@gmail.com
+* **Personlig mail:** tes_7583@hotmail.com
 
 ### William Bolding
 * **E-mail:** w.bolding@outlook.com
