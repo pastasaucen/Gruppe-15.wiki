@@ -29,6 +29,6 @@ JEsus.
 * **Telefon:** 42 21 22 21
 
 ## Vejleder
-### Navn på vejleder
-* **E-mail:**
+### Henrik Lykkegaard Larsen
+* **E-mail:** hlla@mmmi.sdu.dk
 * **Telefon:**
