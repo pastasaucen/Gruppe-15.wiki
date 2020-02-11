@@ -13,6 +13,9 @@ Gruppe evaluering datoer: uge 11
 
 # 18.02.20
 ### Dagsorden
+- Dagens opgaver
+- Gennemgå plan for semesteret 
+- Brainstorm ideer
 ### Opgaver til næste gang
 ### Næste møde
 
@@ -30,16 +33,16 @@ Værktøjer - i gruppekontrakt
 - social media
 - Times we are available
 - kanban board
-Discussing the case
-- TV2 - who
-1. and 2. iteration 
-- what do we have to turn in
-Choosing which counselor we want
+Discord
+Belbein roles
+læse case og lave egen kravspecifikation
 ### Vejleder
 Opgaver i denne uge og næste
 ### Chores for next
+- Gennemlæse Case og tænke over ideer
+- Sende mail til vejleder
 ### Next meeting
-
+- Tirsdag 18.02.20 kl. 8:00 i projektlokale
 ***
 
 # 04.02.20
