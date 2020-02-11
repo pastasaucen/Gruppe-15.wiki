@@ -1,1 +1,1 @@
-Welcome to the **GruppeX**!
+Welcome to the **Gruppe 15**!
