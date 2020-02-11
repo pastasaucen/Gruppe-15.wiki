@@ -4,7 +4,8 @@
 * **Telefon:** 61 68 11 69
 
 ### Christian Bodeval Johansen
-* **E-mail:** chrjo19@student.sdu.dk
+* **E-mail:** chrjo19@student.sdu.dk 
+* **Personlig E-mail:** chrille009@gmail.com
 * **Telefon:** 27 20 24 28
 
 ### Jeppe Strenstrup
