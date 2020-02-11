@@ -14,6 +14,7 @@
 
 ### Nicolaj Skov Nielsen
 * **E-mail:** nicni19@student.sdu.dk
+* **Personlig E-mail:** nicolajskovprivat@gmail.com
 * **Telefon:** 23 98 38 58
 
 ### Tesniem El-Merie
