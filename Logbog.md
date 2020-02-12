@@ -15,6 +15,7 @@ Gruppe evaluering datoer: uge 11
 ### Dagsorden
 - Dagens opgaver
 - Gennemgå plan for semesteret 
+- Spørgsmål til TV2 - OL
 - Brainstorm ideer
 ### Opgaver til næste gang
 ### Næste møde
