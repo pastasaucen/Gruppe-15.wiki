@@ -14,6 +14,10 @@ Gruppe evaluering datoer: uge 11
 # 18.02.20
 ### Dagsorden
 - Dagens opgaver
+- Projektforslag
+- vejleder møde
+1. projektforslag
+1. Hvad skal vi (projekt plan)
 - Gennemgå plan for semesteret 
 - Spørgsmål til TV2 - OL
 - Brainstorm ideer
