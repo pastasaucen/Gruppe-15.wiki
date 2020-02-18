@@ -1,11 +1,22 @@
-[Google Drive](https://drive.google.com/drive/folders/1feO3Wh9-aZgyvDy-ytHv2b2eKlCpbVmK)
+# Hurtige links
+Her er en samling links. Det er opdelt efter kategorier som burde gøre navigationoplevelsen nemmere. 
 
-[Glo board](https://app.gitkraken.com/glo/board/XbqOln6ElQAPBAkS)
+## Projektværktøjer
+* [Google Drive](https://drive.google.com/drive/folders/1feO3Wh9-aZgyvDy-ytHv2b2eKlCpbVmK)
 
-[Project Case](https://docs.google.com/document/d/1p6lQjWV76TX9uTLst2OAdmV07XfMRn5fObelzBpd2EI/edit?fbclid=IwAR1rPyGUamXoMFNUY8yt6oGtLvwzuUEnMrJZLFXq62otGROQdom07UBcsRM)
+* [GloBoard](https://app.gitkraken.com/glo/board/XbqOln6ElQAPBAkS)
 
-[Vejlederkontrakt](https://docs.google.com/document/d/1RTSZXVz7cPd0flyw2wU_EMscogon7dNma_pMbHYbRLo/edit?usp=sharing)
+## Afleveringer
+* [Inceptionsdokumentet](https://1drv.ms/w/s!AhrewWGMWoRBg4l8PRLfEUA5fhWKEQ?e=x81SOI)
 
-[Projektforslag](https://docs.google.com/document/d/1yg3Enk_W3qcoLOxUKSiZ4b8YbhhBs-uH_aIrYdslF3E/edit?usp=sharing)
+* [Rapport](https://1drv.ms/w/s!AhrewWGMWoRBg4kx2ZEwOdMN-DqIgg?e=JcHaho)
 
-[Inceptionsdokumentet](https://1drv.ms/w/s!AhrewWGMWoRBg4l8PRLfEUA5fhWKEQ?e=x81SOI)
+## Nyttige dokumenter
+* [Samarbejdsaftale](https://docs.google.com/document/d/1V--b5NnuzvEaAlDky9qfXoerRN60i30os__WBw9bycA/edit?usp=sharing)
+
+* [Vejlederkontrakt](https://docs.google.com/document/d/1RTSZXVz7cPd0flyw2wU_EMscogon7dNma_pMbHYbRLo/edit?usp=sharing)
+
+* [Projektforslag](https://docs.google.com/document/d/1yg3Enk_W3qcoLOxUKSiZ4b8YbhhBs-uH_aIrYdslF3E/edit?usp=sharing)
+
+* [Project case](https://docs.google.com/document/d/1p6lQjWV76TX9uTLst2OAdmV07XfMRn5fObelzBpd2EI/edit?fbclid=IwAR1rPyGUamXoMFNUY8yt6oGtLvwzuUEnMrJZLFXq62otGROQdom07UBcsRM)
+
