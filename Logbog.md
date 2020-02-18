@@ -45,7 +45,7 @@ Referent: Tesniem
 - kanban diagram (Christian)
 
 ### Næste møde
-Onsdag d. 19.02.20 kl 08:00 i projektlokalet
+Onsdag d. 19.02.20 kl 08:00 i Softwarestudiezonen
 ***
 
 # 11.02.20
