@@ -10,20 +10,38 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 25.02.20
+- Kladeudgave af kravspecifikationer
+- Egen projektrammeplan (Christian)
+
+***
+
+# 19.02.20
+### Dagsorden
+- inceptions dokument
+### Næste møde
+
+***
 
 # 18.02.20
+Ordstyrere: Christian
+
+Referent: Tesniem
 ### Dagsorden
 - Dagens opgaver
 - Projektforslag
-- vejleder møde
-1. projektforslag
-1. Hvad skal vi (projekt plan)
 - Gennemgå plan for semesteret 
 - Spørgsmål til TV2 - OL
-- Brainstorm ideer
-### Opgaver til næste gang
-### Næste møde
+### Vejleder møde
+- Projektforslag
+- Company meeting uge 10
+1. Deadline for spørgsmål - 28. februar
+1. tekniske spørgsmål - ja
+- Kanban board
+- inceptions dokumentet opstilling
 
+### Næste møde
+Onsdag d. 19.02.20 kl 08:00 i projektlokalet
 ***
 
 # 11.02.20
