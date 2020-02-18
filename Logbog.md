@@ -37,8 +37,12 @@ Referent: Tesniem
 - Company meeting uge 10
 1. Deadline for spørgsmål - 28. februar
 1. tekniske spørgsmål - ja
-- Kanban board
-- inceptions dokumentet opstilling
+- mileplænsplan
+
+### Opgaver der skal laves
+- Opstilling af Inception dokument (Tesniem)
+- kanban board (Andreas)
+- kanban diagram (Christian)
 
 ### Næste møde
 Onsdag d. 19.02.20 kl 08:00 i projektlokalet
