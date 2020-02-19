@@ -11,16 +11,27 @@ Gruppe evaluering datoer: uge 11
 
 ***
 # 25.02.20
-- Kladeudgave af kravspecifikationer
-- Egen projektrammeplan (Christian)
+- Dagsorden
+- Resume af TV2 møde
+- Inceptions dokument
+### Vejleder møde
+- Gennemgå inceptionsdokument krav
+- rettelser fra sidst
+
 
 ***
 
 # 19.02.20
-### Dagsorden
-- inceptions dokument
-### Næste møde
+Ordstyrer: Christian
 
+Referent: Tesniem
+### Dagsorden
+- Gantt diagram og board
+- Planlægning af inception
+- inceptions dokument
+- Sende besked til vejlede
+### Næste møde
+Tirsdag d. 25.02.20 kl 08:00 i projektlokalet
 ***
 
 # 18.02.20
