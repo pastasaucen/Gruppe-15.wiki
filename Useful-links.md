@@ -6,6 +6,8 @@ Her er en samling links. Det er opdelt efter kategorier som burde gøre navigati
 
 * [GloBoard](https://app.gitkraken.com/glo/board/XbqOln6ElQAPBAkS)
 
+* [Gantt-diagram](https://docs.google.com/spreadsheets/d/1duCZPQZeF6UlAUgx0KePm0oJZ7a-u8azHuVuwr7GrAQ/edit)
+
 ## Afleveringer
 * [Inceptionsdokumentet](https://1drv.ms/w/s!AhrewWGMWoRBg4l8PRLfEUA5fhWKEQ?e=x81SOI)
 
