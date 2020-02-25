@@ -13,6 +13,8 @@ Her er en samling links. Det er opdelt efter kategorier som burde gøre navigati
 
 * [Rapport](https://1drv.ms/w/s!AhrewWGMWoRBg4kx2ZEwOdMN-DqIgg?e=JcHaho)
 
+* [TV2-resumé](https://1drv.ms/w/s!AhrewWGMWoRBg4pxuWRpw98PEYWt0g?e=v6KOee)
+
 ## Nyttige dokumenter
 * [Samarbejdsaftale](https://docs.google.com/document/d/1V--b5NnuzvEaAlDky9qfXoerRN60i30os__WBw9bycA/edit?usp=sharing)
 
