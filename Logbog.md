@@ -26,14 +26,23 @@ Referent: Tesniem
 - Resume af TV2 møde
 - Spørgsmål til TV2 teknisk
 1. Kig på vores problemformulering
+1. Spørgsmål om aktører og brugsmønstre
+1. Hvad prioritere de i et virkende program
+1. data eksempler vi kan bruge?
+1. Hvad er deres eget format? spørg Jeppe om spørgmpål
 1. Sendes til Henrik senest fredag 
 - Inceptions dokument opdeling af opgaver til næste gang
+
 ### Vejleder møde
 - Gennemgå inceptionsdokument krav
 1. resourcer - hvor meget vi vil arbejde i elaborations fasen (uge for uge/tidsplan)
 2. kritisk risici - swat analyse, hvad kan gå galt i programmet
 - Resume og foretningsanalyse
 - rettelser fra sidst
+
+### Opgaver til næste gang
+-
+
 ### Næste møde
 
 
