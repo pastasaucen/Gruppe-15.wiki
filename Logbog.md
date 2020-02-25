@@ -17,6 +17,10 @@ Gruppe evaluering datoer: uge 11
 - Svar omkring organisations analyse og resume
 - konstruktiv kritik af Inceptionsdokument
 
+# 26.02.20
+Discord møde kl 19
+- Godkende og aflevere resume af TV2
+
 ***
 # 25.02.20
 Ordføre: Tesniem
