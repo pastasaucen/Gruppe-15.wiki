@@ -10,9 +10,10 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
-# xx
+# 03.03.20
 ### Dagsorden
 - Deadlines til de forskellige ting
+- Møde med TV2
 ### Vejleder
 - Svar omkring organisations analyse og resume
 - konstruktiv kritik af Inceptionsdokument
@@ -20,6 +21,8 @@ Gruppe evaluering datoer: uge 11
 # 26.02.20
 Discord møde kl 19
 - Godkende og aflevere resume af TV2
+### Næste møde
+Tirsdag d. 03.03.20 kl 09:00 i projektlokalet
 
 ***
 # 25.02.20
@@ -45,10 +48,10 @@ Referent: Tesniem
 - rettelser fra sidst
 
 ### Opgaver til næste gang
--
+- Man går ind i inceptiondokumentet og tilføjer så meget som muligt hvor det er muligt
 
 ### Næste møde
-
+Onsdag d. 26.02.20 kl 19 over discord
 
 ***
 
