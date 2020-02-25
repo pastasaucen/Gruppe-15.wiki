@@ -12,7 +12,7 @@
 * **E-mail:** jelau19@student.sdu.dk
 * **Personlig E-mail:** jepstrup@gmail.com
 * **Telefon:** 20 28 61 03
-JEsus. 
+
 ### Nicolaj Skov Nielsen
 * **E-mail:** nicni19@student.sdu.dk
 * **Personlig E-mail:** nicolajskovprivat@gmail.com
