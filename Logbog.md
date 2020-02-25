@@ -10,13 +10,31 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# xx
+### Dagsorden
+- Deadlines til de forskellige ting
+### Vejleder
+- Svar omkring organisations analyse og resume
+- konstruktiv kritik af Inceptionsdokument
+
+***
 # 25.02.20
-- Dagsorden
+Ordføre: Tesniem
+
+Referent: Tesniem
+### Dagsorden
 - Resume af TV2 møde
-- Inceptions dokument
+- Spørgsmål til TV2 teknisk
+1. Kig på vores problemformulering
+1. Sendes til Henrik senest fredag 
+- Inceptions dokument opdeling af opgaver til næste gang
 ### Vejleder møde
 - Gennemgå inceptionsdokument krav
+1. resourcer - hvor meget vi vil arbejde i elaborations fasen (uge for uge/tidsplan)
+2. kritisk risici - swat analyse, hvad kan gå galt i programmet
+- Resume og foretningsanalyse
 - rettelser fra sidst
+### Næste møde
 
 
 ***
