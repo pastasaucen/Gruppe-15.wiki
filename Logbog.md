@@ -15,9 +15,21 @@ Gruppe evaluering datoer: uge 11
 - Opdeling af Incceptionsdokument til næste gang
 - Deadlines til de forskellige ting
 - Møde med TV2
+
 ### Vejleder
 - Svar omkring organisations analyse og resume
 - konstruktiv kritik af Inceptionsdokument
+- Spørgsmål til vejler¨i mail
+1. Foretningsanalyse( er det hele resumet eller et resume af resumeet vi skal have ind)
+2. Hovedtekst - overordnet kravspecifikationer(afgrænsning og krav skal være begrundet i forretningsanalysen.)
+3.  Hvad er afleveringsdatoerne for 1. og 2. iteration. 
+
+### Til næste gang
+- Inceptionsdokument er opdelt og skal færdiggøres så meget som muligt. 
+- Sende mail til Henrik
+
+### Næste Møde 
+Tirsdag d. 10.03.20 kl 8:00 i projektlokale
 
 ***
 
