@@ -12,6 +12,7 @@ Gruppe evaluering datoer: uge 11
 ***
 # 03.03.20
 ### Dagsorden
+- Opdeling af Incceptionsdokument til næste gang
 - Deadlines til de forskellige ting
 - Møde med TV2
 ### Vejleder
