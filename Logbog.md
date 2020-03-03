@@ -10,6 +10,29 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+### 24.03.20
+# Dagsorden
+- UML Diagram om hvad vi vil kode for hele projektet
+
+***
+# 17.03.20
+### Poster session
+### Dagsorden
+- Rette inceptionsdokument i forhold til poster session
+- Aflevere inceptionsdokument
+- Brainstorme ikke kode delen til produktete (lave en plan over hvad vi vil have så vi kan lave UML ugen efter)
+
+***
+# 10.03.20
+### Dagsorden
+- inceptionsdokument færdiggøre
+- Udarbejde poster
+### Vejleder
+- hvornår skal inception afleveres
+### Til næste gang
+### Næste møde
+
+***
 # 03.03.20
 ### Dagsorden
 - Opdeling af Incceptionsdokument til næste gang
