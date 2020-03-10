@@ -8,7 +8,7 @@
 * **Personlig E-mail:** chrille009@gmail.com
 * **Telefon:** 27 20 24 28
 
-### Jeppe Strenstrup
+### Jeppe Stenstrup Lauridsen
 * **E-mail:** jelau19@student.sdu.dk
 * **Personlig E-mail:** jepstrup@gmail.com
 * **Telefon:** 20 28 61 03
