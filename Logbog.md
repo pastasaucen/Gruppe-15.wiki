@@ -17,7 +17,10 @@ Gruppe evaluering datoer: uge 11
 ***
 # 17.03.20
 ### Poster session
+kl. 10:15 i U142
 ### Dagsorden
+- printe poster
+- poster session
 - Rette inceptionsdokument i forhold til poster session
 - Aflevere inceptionsdokument
 - Brainstorme ikke kode delen til produktete (lave en plan over hvad vi vil have så vi kan lave UML ugen efter)
@@ -33,7 +36,10 @@ Gruppe evaluering datoer: uge 11
 ### Vejleder
 - svar på spørgsmål vi sendte over mails
 ### Til næste gang
+- færdiggøre poster (Jeppe)
+- skrive sig på opgave til poster session
 ### Næste møde
+Tirsdag d. 17.03.20 kl 8:00 i projektlokale
 
 ***
 # 03.03.20
