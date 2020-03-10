@@ -25,17 +25,13 @@ Gruppe evaluering datoer: uge 11
 ***
 # 10.03.20
 ### Dagsorden
+- evaluering af samarbejdsaftale
 - inceptionsdokument færdiggøre
-- Udarbejde poster
+1. rette den efter
+- Udarbejde poster (Jeppe)
+- poster session næste gang, hvornår mødes vi?
 ### Vejleder
-- hvornår skal inception afleveres
-
-**Svar på spørgsmål**
-- Det er resuméet vi skulle sætte ind.
-- Det er systemafgrænsningen. Der skal derfor begrundes hvorfor vi fokuserer på den valgte del af systemet.
-- Der skal _ikke_ afleveres noget kode ved første og anden iteration.
-- Posteren skal være fysisk.
-
+- svar på spørgsmål vi sendte over mails
 ### Til næste gang
 ### Næste møde
 
