@@ -29,6 +29,13 @@ Gruppe evaluering datoer: uge 11
 - Udarbejde poster
 ### Vejleder
 - hvornår skal inception afleveres
+
+**Svar på spørgsmål**
+- Det er resuméet vi skulle sætte ind.
+- Det er systemafgrænsningen. Der skal derfor begrundes hvorfor vi fokuserer på den valgte del af systemet.
+- Der skal _ikke_ afleveres noget kode ved første og anden iteration.
+- Posteren skal være fysisk.
+
 ### Til næste gang
 ### Næste møde
 
