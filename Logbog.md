@@ -18,12 +18,15 @@ Gruppe evaluering datoer: uge 11
 # 24.03.20
 ### Dagsorden
 - Gennemgå elaborationsfase
-- opbygge Sprint
+- opbygge Sprint/scrum
 - Kigge på deadlines 
 ### Vejledermøde
-- elaborationsfasen
-- mængden af brugsmønstre osv
+- elaborationsfasen 
+1. GSE skabelon under poster
 - hvad er endelig afleveringsdatoer
+1. rapport og kode sammen
+- hvad skal afleveres 1. itteration
+1. kode og rapport indtil videre, ikke noget  specifikt
 - feedback til inceptionsdokument
 - scrum?
 ### Opgaver til næste gang
