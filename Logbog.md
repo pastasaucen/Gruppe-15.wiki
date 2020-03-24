@@ -12,7 +12,7 @@ Gruppe evaluering datoer: uge 11
 ***
 # 26.03.20
 ### Dagsordenen
-- spørgsmål til TV2
+- spørgsmål til TV2 (igen)
 
 ***
 # 24.03.20
@@ -22,7 +22,10 @@ Gruppe evaluering datoer: uge 11
 - Kigge på deadlines 
 ### Vejledermøde
 - elaborationsfasen
+- mængden af brugsmønstre osv
 - hvad er endelig afleveringsdatoer
+- feedback til inceptionsdokument
+- scrum?
 ### Opgaver til næste gang
 ### Næste møde
 Torsdag d. 26. 03. 20 - Online på discord
