@@ -10,11 +10,22 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 26.03.20
+### Dagsordenen
+- spørgsmål til TV2
+
+***
 # 24.03.20
 ### Dagsorden
-- UML Diagram om hvad vi vil kode for hele projektet
-
-### Plan for næste gang:
+- Gennemgå elaborationsfase
+- opbygge Sprint
+- Kigge på deadlines 
+### Vejledermøde
+- elaborationsfasen
+- hvad er endelig afleveringsdatoer
+### Opgaver til næste gang
+### Næste møde
+Torsdag d. 26. 03. 20 - Online på discord
 
 ***
 # 17.03.20
@@ -24,7 +35,6 @@ kl. 10:15 i U142
 - Få feedback fra andre grupper
 - Rette inceptionsdokument i forhold til feedback
 - Aflevere inceptionsdokument
-- Brainstorme ikke kode delen til produktet (lave en plan over hvad vi vil have så vi kan lave UML ugen efter)
 
 ***
 # 10.03.20
