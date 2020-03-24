@@ -30,7 +30,7 @@ Torsdag d. 26. 03. 20 - Online på discord
 ***
 # 17.03.20
 ### Poster session
-kl. 10:15 i U142
+online reviews
 ### Dagsorden
 - Få feedback fra andre grupper
 - Rette inceptionsdokument i forhold til feedback
