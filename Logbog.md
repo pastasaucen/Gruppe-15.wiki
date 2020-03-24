@@ -12,6 +12,7 @@ Gruppe evaluering datoer: uge 11
 ***
 # 26.03.20
 ### Dagsordenen
+- Scrum
 - spørgsmål til TV2 (igen)
 
 ***
@@ -30,6 +31,7 @@ Gruppe evaluering datoer: uge 11
 - feedback til inceptionsdokument
 - scrum?
 ### Opgaver til næste gang
+- Læse omkring Scrum
 ### Næste møde
 Torsdag d. 26. 03. 20 - Online på discord
 
