@@ -14,6 +14,8 @@ Gruppe evaluering datoer: uge 11
 ### Dagsorden
 - UML Diagram om hvad vi vil kode for hele projektet
 
+### Plan for næste gang:
+
 ***
 # 17.03.20
 ### Poster session
