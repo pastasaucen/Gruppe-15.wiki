@@ -2,6 +2,7 @@
 Gruppe nr. 15
 
 Projektlokale: ø22-508-1 Gr. D
+Alternativt mødested: Discord channel
 
 Vejleder: Henrik Larsen
 
@@ -14,6 +15,11 @@ Gruppe evaluering datoer: uge 11
 ### Dagsordenen
 - Scrum
 - spørgsmål til TV2 (igen)
+- Analyser
+- Besked til Henrik
+### Til næste gang
+### Næste møde
+Tirsdag d. 31.03.20 - kl 8:00 Online på Disccord
 
 ***
 # 24.03.20
