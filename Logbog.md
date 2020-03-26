@@ -11,6 +11,9 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 31.03.20
+
+***
 # 26.03.20
 ### Dagsordenen
 - Scrum
