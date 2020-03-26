@@ -14,6 +14,10 @@ Gruppe evaluering datoer: uge 11
 # 31.03.20
 ### Dagsorden
 - Spørgsmål til TV2 8:15 - 12:00
+- Ashta organisere
+- plan for analyser
+- Design/implentering (kan vi gå i gang)
+### Næste møde
 
 ***
 # 26.03.20
