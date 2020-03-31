@@ -13,7 +13,8 @@ Gruppe evaluering datoer: uge 11
 ***
 # 03.04.20
 Tesniem deltager ikke i dagens møde
-### 
+### Dagsorden
+- Scrum
 - Design klasse diagram for alle brugsmønstre (som vi har arbejdet med)
 - Sende mail til Henrik
 1. skal vi oversætte registrering Danmark til engelsk?
