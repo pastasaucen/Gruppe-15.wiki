@@ -19,7 +19,8 @@ Gruppe evaluering datoer: uge 11
 - Design/implentering (kan vi gå i gang)
 - Astah organisere
 ### Vejledermøde
-- implementering
+- Implementering
+- Brugsmønstre som er include, skal de prioriteres lige så højt som de brugsmønstrer som bruger dem? Eller kan de vente?
 ### Næste møde
 
 ***
