@@ -11,18 +11,27 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 03.04.20
+Tesniem deltager ikke i dagens møde
+### 
+- Design klasse diagram for alle brugsmønstre (som vi har arbejdet med)
+- Sende mail til Henrik
+1. skal vi oversætte registrering Danmark til engelsk?
+- arbejdsopgaver til Tes inden næste gang
+### Næste møde
+Tirsdag d. 14.04.20 kl 8:00 - Online Discord
+***
 # 31.03.20
 ### Dagsorden
 - Scrum
 - Spørgsmål til TV2 8:15 - 12:00 (DONE)
 - Analyser
-- Design/implentering (kan vi gå i gang)
 - Astah organisere
 ### Vejledermøde
 - Implementering
 - Brugsmønstre som er include, skal de prioriteres lige så højt som de brugsmønstrer som bruger dem? Eller kan de vente?
 ### Næste møde
-
+Fredag d. 03.04.20 kl 8:00 - Online Discord
 ***
 # 26.03.20
 ### Dagsordenen
