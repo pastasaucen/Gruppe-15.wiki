@@ -9,6 +9,13 @@ Vejleder: Henrik Larsen
 Vejleder møde: projektlokale tirsdage kl. 10:30
 
 Gruppe evaluering datoer: uge 11
+***
+# 14.04.20
+### Dagsorden
+- Scrum
+### Vejledermøde
+- Tjekke vores klassediagram igennem for korrekt aggregering og komposition.
+### Næste møde
 
 ***
 # 03.04.20
@@ -19,6 +26,13 @@ Tesniem deltager ikke i dagens møde
 - Sende mail til Henrik
 1. skal vi oversætte registrering Danmark til engelsk?
 - arbejdsopgaver til Tes inden næste gang
+### Hvad der blev gjort
+- Vi samlede analyseklassediagrammet til et stort diagram.
+- Der blev udarbejdet et designklassediagram for brugsmønstrene "Opret produktion" og "Opret medvirkende".
+- Vi har aftalt ikke at mødes i påskeferien og at der ikke vil blive giver arbejdsopgaver indtil næste møde.
+    - Dermed ingen opgaver til dig Tes. Du må dog meget gerne kigge klassediagrammerne igennem :)
+    - Dine opfølgende spørgsmål kan evt. bruges til at dokumentere diagrammerne bedre i form af annotationer.
+- Der er *ikke* sendt nogen mail til Henrik (a.k.a. Henning).
 ### Næste møde
 Tirsdag d. 14.04.20 kl 8:00 - Online Discord
 ***
