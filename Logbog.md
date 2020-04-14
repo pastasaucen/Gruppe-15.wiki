@@ -13,6 +13,7 @@ Gruppe evaluering datoer: uge 11
 # 14.04.20
 ### Dagsorden
 - Scrum
+- Begyndelse på implementering (evt. i par)
 ### Vejledermøde
 - Tjekke vores klassediagram igennem for korrekt aggregering og komposition.
 ### Næste møde
