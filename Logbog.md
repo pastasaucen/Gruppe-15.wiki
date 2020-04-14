@@ -18,6 +18,7 @@ Gruppe evaluering datoer: uge 11
 ### Vejledermøde
 - Tjekke vores klassediagram igennem for korrekt aggregering og komposition.
 - Aflevering af 1. itteration
+- rapport detaljer
 ### Næste møde
 
 ***
