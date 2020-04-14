@@ -14,13 +14,13 @@ Gruppe evaluering datoer: uge 11
 ### Dagsorden
 - Scrum
 - Begyndelse på implementering (evt. i par)
-- rapports
+- rapport fordele opgaver med deadline
 ### Vejledermøde
 - Tjekke vores klassediagram igennem for korrekt aggregering og komposition.
 - Aflevering af 1. itteration
 - rapport detaljer
 ### Næste møde
-
+Torsdag d. 16.04.20 kl 8:00 på discord
 ***
 # 03.04.20
 Tesniem deltager ikke i dagens møde
