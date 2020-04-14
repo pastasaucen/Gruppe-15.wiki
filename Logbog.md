@@ -8,13 +8,19 @@ Vejleder: Henrik Larsen
 
 Vejleder møde: projektlokale tirsdage kl. 10:30
 
+***
+# 16.04.20
+### Dagsorden
+- rapport fordele opgaver med deadline
+- sende mail til Henrik
+- kigge på dagsorden til tirsdag (presentation)
+
 Gruppe evaluering datoer: uge 11
 ***
 # 14.04.20
 ### Dagsorden
 - Scrum
 - Begyndelse på implementering (evt. i par)
-- rapport fordele opgaver med deadline
 ### Vejledermøde
 - Tjekke vores klassediagram igennem for korrekt aggregering og komposition.
 - Aflevering af 1. itteration
