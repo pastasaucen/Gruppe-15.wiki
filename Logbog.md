@@ -17,6 +17,7 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 3. GUI
 - rapport fordele opgaver med deadline
 - sende mail til Henrik
+1. Hvornår for vi svar på inceptionsdokumentet
 - kigge på dagsorden til tirsdag (presentation)
 # Næste møde
 
