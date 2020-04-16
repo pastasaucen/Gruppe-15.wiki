@@ -11,9 +11,15 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 ***
 # 16.04.20
 ### Dagsorden
+- Kode
+1. Datalag - starte med at lave fælles?
+2. par programmering - 3 brugsmønstre
+3. GUI
 - rapport fordele opgaver med deadline
 - sende mail til Henrik
 - kigge på dagsorden til tirsdag (presentation)
+# Næste møde
+
 
 Gruppe evaluering datoer: uge 11
 ***
