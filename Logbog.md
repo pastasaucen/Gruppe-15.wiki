@@ -8,6 +8,20 @@ Vejleder: Henrik Larsen
 
 Vejleder møde: projektlokale tirsdage kl. 10:30
 
+Gruppe evaluering datoer: uge 11
+
+***
+# 21.04.20
+### Dagsorden
+- Gøre klar til presentation
+- Fælles præsentation Henriks grupper
+- rapport fordele opgaver og planlægge
+
+
+***
+# 17.04.20
+### Dagsorden
+- sætte kode sammen
 ***
 # 16.04.20
 ### Dagsorden
@@ -20,9 +34,8 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 1. Hvornår for vi svar på inceptionsdokumentet
 - kigge på dagsorden til tirsdag (presentation)
 # Næste møde
+Fredag d. 17.04.20 kl 8:00
 
-
-Gruppe evaluering datoer: uge 11
 ***
 # 14.04.20
 ### Dagsorden
