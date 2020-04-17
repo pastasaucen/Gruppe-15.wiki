@@ -21,7 +21,9 @@ Gruppe evaluering datoer: uge 11
 ***
 # 17.04.20
 ### Dagsorden
-- sætte kode sammen
+- sætte kode sammen --> virker nu
+### Næste møde
+Tirsdag d. 21.04.20 kl 8:00 discord
 ***
 # 16.04.20
 ### Dagsorden
