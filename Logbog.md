@@ -11,7 +11,11 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
-# Henrik
+# 22.04.20
+### Dagsorden
+- Problemformulering, skal den ændres
+- Besked til Henrik sendes
+### Henrik
 - SKal vi bruger romertal eller tal til afsnit indeling
 - må vi have underoverskrifter på indledningen
 ***
@@ -22,7 +26,7 @@ Gruppe evaluering datoer: uge 11
 - rapport fordele opgaver og planlægge
 
 # Næste Møde
-Onsdag d. 22.04.20 kl. x , Discord
+Onsdag d. 22.04.20 kl. 08:00 , Discord
 
 
 ***
