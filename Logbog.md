@@ -17,6 +17,9 @@ Gruppe evaluering datoer: uge 11
 - Fælles præsentation Henriks grupper
 - rapport fordele opgaver og planlægge
 
+# Næste Møde
+Onsdag d. 22.04.20 kl. x , Discord
+
 
 ***
 # 17.04.20
