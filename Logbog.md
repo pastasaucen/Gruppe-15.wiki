@@ -11,6 +11,10 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# Henrik
+- SKal vi bruger romertal eller tal til afsnit indeling
+- må vi have underoverskrifter på indledningen
+***
 # 21.04.20
 ### Dagsorden
 - Gøre klar til presentation
