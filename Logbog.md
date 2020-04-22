@@ -14,10 +14,13 @@ Gruppe evaluering datoer: uge 11
 # 22.04.20
 ### Dagsorden
 - Problemformulering, skal den ændres
+- aflever 1. iteration
 - Besked til Henrik sendes
 ### Henrik
 - SKal vi bruger romertal eller tal til afsnit indeling
 - må vi have underoverskrifter på indledningen
+### Næste møde
+Tirsdag d.28.04.20 kl 8:00 på Discord
 ***
 # 21.04.20
 ### Dagsorden
