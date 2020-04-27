@@ -9,11 +9,22 @@ Vejleder: Henrik Larsen
 Vejleder møde: projektlokale tirsdage kl. 10:30
 
 Gruppe evaluering datoer: uge 11
-
+***
+# 28.04.20
+### Dagsorden
+- Scrum review.
+- Scrum retrospective.
+- Planlæg næste iteration.
+### Henrik
+- Skal vi benytte en relationel database eller en NoSQL-database.
+    - Hvad er for og imod? Vi tænker umiddelbart en relationel.
+- Hvordan planlægger man præsentationslaget og persistenslaget effektivt? Vi er meget sikre på domænelaget, men vi har ikke hørt hvordan det gøres i de andre lag. Her har vi jo ikke de samme klasser fra analyseklassediagrammet osv.
+### Næste møde
+Tirsdag d.05.05.20 kl 8:00 på Discord
 ***
 # 22.04.20
 ### Dagsorden
-- Problemformulering, skal den ændres
+- Problemformulering, skal den ændres?
 - aflever 1. iteration
 - Besked til Henrik sendes
 ### Henrik
