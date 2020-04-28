@@ -20,6 +20,15 @@ Gruppe evaluering datoer: uge 11
 - Skal vi benytte en relationel database eller en NoSQL-database.
     - Hvad er for og imod? Vi tænker umiddelbart en relationel.
 - Hvordan planlægger man præsentationslaget og persistenslaget effektivt? Vi er meget sikre på domænelaget, men vi har ikke hørt hvordan det gøres i de andre lag. Her har vi jo ikke de samme klasser fra analyseklassediagrammet osv.
+
+Svar 
+- Skal være SQL database
+- Overskrift nummering, hvad end giver mest mening for os
+- Persistenslaget planlægning: ikke rigtig nogen tilgang
+- Planlægning af brugsmønstre: overordnet diagrammer så det giver mening for os
+- indledning må gerne have underoverskrifter
+- resultater fra første og anden iteration må skrives ind som vi vil, så også som underoverskrifter for hver
+- Alle bilag skal ind som hele dokumenter, ikke links
 ### Næste møde
 Tirsdag d.05.05.20 kl 8:00 på Discord
 ***
