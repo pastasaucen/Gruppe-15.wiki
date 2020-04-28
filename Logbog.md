@@ -15,6 +15,7 @@ Gruppe evaluering datoer: uge 11
 - Scrum review.
 - Scrum retrospective.
 - Planlæg næste iteration.
+- Besked til Henrik
 ### Henrik
 - Skal vi benytte en relationel database eller en NoSQL-database.
     - Hvad er for og imod? Vi tænker umiddelbart en relationel.
