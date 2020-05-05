@@ -16,6 +16,8 @@ Gruppe evaluering datoer: uge 11
 - par programmerings arbejde på de forskellige lag
 - Vejleder møde kl 10:30
 1. Business case
+2. Diagrammer skal måske splittes op alt efter størrelse. 
+3. Ændringer af rapport krav --> Video presentation
 - Fællesmøde kl 14
 1. Branches der ikke bruges skal slettes
 - Sende mail til vejleder
