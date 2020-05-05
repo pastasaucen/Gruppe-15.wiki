@@ -17,6 +17,7 @@ Gruppe evaluering datoer: uge 11
 - Vejleder møde kl 10:30
 1. Business case
 - Fællesmøde kl 14
+1. Branches der ikke bruges skal slettes
 - Sende mail til vejleder
 ### Næste møde
 Tirsdag d. 12.05.20 kl 8:00 på Discord 
