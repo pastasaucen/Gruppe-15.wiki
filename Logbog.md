@@ -9,6 +9,15 @@ Vejleder: Henrik Larsen
 Vejleder møde: projektlokale tirsdage kl. 10:30
 
 Gruppe evaluering datoer: uge 11
+
+***
+# 05.05.20
+### Dagsorden 
+- par programmerings arbejde på de forskellige lag
+- Vejleder møde kl 10:30
+- Fællesmøde kl 14
+- Sende mail til vejleder
+
 ***
 # 28.04.20
 ### Dagsorden
