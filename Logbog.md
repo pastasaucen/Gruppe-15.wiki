@@ -15,8 +15,11 @@ Gruppe evaluering datoer: uge 11
 ### Dagsorden 
 - par programmerings arbejde på de forskellige lag
 - Vejleder møde kl 10:30
+1. Business case
 - Fællesmøde kl 14
 - Sende mail til vejleder
+### Næste møde
+Tirsdag d. 12.05.20 kl 8:00 på Discord 
 
 ***
 # 28.04.20
