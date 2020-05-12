@@ -21,6 +21,8 @@ Gruppe evaluering datoer: uge 11
 - Fællesmøde kl 14
 1. Branches der ikke bruges skal slettes
 - Sende mail til vejleder
+### Henrik
+- Opdeling af log ind og resten af persistenslaget, og opretning af forskellige connections for at holde det adskilt. 
 ### Næste møde
 Tirsdag d. 12.05.20 kl 8:00 på Discord 
 
