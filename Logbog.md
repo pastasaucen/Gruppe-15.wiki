@@ -13,8 +13,9 @@ Gruppe evaluering datoer: uge 11
 ***
 # 15.05.20
 ### Dagsorden
-- Par programmering 
 - Scrum
+- Par programmering 
+- Code review
 - Mail til vejleder
 ### Næste møde
 Mandag d. 18.05.20 kl. 08:00 på Discord
