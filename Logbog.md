@@ -16,6 +16,8 @@ Gruppe evaluering datoer: uge 11
 - Scrum
 - Par programmering 
 - Code review
+- Merge med master 
+1. Alle tre lag er pushet
 - Mail til vejleder
 ### Næste møde
 Mandag d. 18.05.20 kl. 08:00 på Discord
