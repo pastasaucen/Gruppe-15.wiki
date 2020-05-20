@@ -11,10 +11,19 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 20.05.20
+### Dagsorden
+- Par programmering 
+- Merge 
+- Kode færdigt
+
+***
 # 19.05.20
 ### Dagsorden
 - Scrum
 - Vejledermøde
+- Merge
+- Par programmering
 ### Næste møde
 Onsdag d. 20.05.20 kl 08:00 på Discord
 ***
