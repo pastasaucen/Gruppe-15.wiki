@@ -11,6 +11,13 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 26.05.20
+### Dagsorden
+- Rapport skrivning
+- Vejleder møde
+- scrum
+
+***
 # 25.05.20
 ### Dagsorden
 - Opdatering af kode
