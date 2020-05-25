@@ -23,6 +23,8 @@ Gruppe evaluering datoer: uge 11
 - Opdatering af kode
 - Gennemgå krav til skriftelig aflevering og spørgsmål til vejleder
 1. Projektdefinitionen og projektets  omfang skal være i overensstemmelse med og begrundet i business casen.
+1. Hvad er kravene til at teste, hvor meget skal vi have med?
+1. F03 Funktionelle krav?
 - Rapport skrivning 
 - scrum
 ### Til næste gang
