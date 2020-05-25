@@ -22,7 +22,7 @@ Gruppe evaluering datoer: uge 11
 ### Dagsorden
 - Opdatering af kode
 - Gennemgå krav til skriftelig aflevering og spørgsmål til vejleder
-1. 
+1. Projektdefinitionen og projektets  omfang skal være i overensstemmelse med og begrundet i business casen.
 - Rapport skrivning 
 - scrum
 ### Til næste gang
