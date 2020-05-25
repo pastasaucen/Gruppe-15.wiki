@@ -13,9 +13,9 @@ Gruppe evaluering datoer: uge 11
 ***
 # 26.05.20
 ### Dagsorden
+- scrum
 - Rapport skrivning
 - Vejleder møde
-- scrum
 
 ***
 # 25.05.20
@@ -28,7 +28,6 @@ Gruppe evaluering datoer: uge 11
 1. FURBS+ fordeling?
 1. God implementerings afsnit, hvordan er det udformet?
 - Rapport skrivning 
-- scrum
 ### Til næste gang
 Prøve koden af og tjekke for rettelser
 ### Næste møde
