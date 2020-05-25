@@ -25,6 +25,8 @@ Gruppe evaluering datoer: uge 11
 1. Projektdefinitionen og projektets  omfang skal være i overensstemmelse med og begrundet i business casen.
 1. Hvad er kravene til at teste, hvor meget skal vi have med?
 1. F03 Funktionelle krav?
+1. FURBS+ fordeling?
+1. God implementerings afsnit, hvordan er det udformet?
 - Rapport skrivning 
 - scrum
 ### Til næste gang
