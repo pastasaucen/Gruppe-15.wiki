@@ -16,6 +16,8 @@ Gruppe evaluering datoer: uge 11
 - scrum
 - Rapport skrivning
 - Vejleder møde
+- Mødes efter vejleder
+- rapport skrivning
 
 ***
 # 25.05.20
