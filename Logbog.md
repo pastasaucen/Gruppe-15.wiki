@@ -15,7 +15,7 @@ Gruppe evaluering datoer: uge 11
 ### Dagsorden
 - Aflevere rapport
 ### Næste møde
-Mandag d. 08.06.20 (Tid besluttes senere)
+Mandag d. 16.06.20 (Tid besluttes senere)
 ***
 # 27.05.20
 ### Dagsorden
