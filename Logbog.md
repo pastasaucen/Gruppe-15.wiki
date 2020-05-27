@@ -11,6 +11,22 @@ Vejleder møde: projektlokale tirsdage kl. 10:30
 Gruppe evaluering datoer: uge 11
 
 ***
+# 28.05.20
+### Dagsorden
+- Aflevere rapport
+### Næste møde
+Mandag d. 08.06.20 (Tid besluttes senere)
+***
+# 27.05.20
+### Dagsorden
+- Scrum
+- Rapports skrivning
+- Samles og kigger på perspektivering
+- Rapport skrivning
+### Næste møde
+Torsdag d. 28.05.20
+
+***
 # 26.05.20
 ### Dagsorden
 - scrum
@@ -18,7 +34,8 @@ Gruppe evaluering datoer: uge 11
 - Vejleder møde
 - Mødes efter vejleder
 - rapport skrivning
-
+### Næste møde
+Onsdag d. 27.05.20 kl 08:00 på Discord
 ***
 # 25.05.20
 ### Dagsorden
